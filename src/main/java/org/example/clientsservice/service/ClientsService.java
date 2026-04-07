@@ -15,7 +15,6 @@ public class ClientsService {
     public ClientsService() {
         hashMap = new HashMap<>();
 
-
         hashMap.put("123-QEW", createClients1());
         hashMap.put("123-EWQ", createClients2());
         hashMap.put("123-DSA", createClients3());
@@ -47,7 +46,7 @@ public class ClientsService {
                 .name("Петр")
                 .middleName("Петров")
                 .surname("Петрович")
-                .birthday(LocalDate.of(2000, 11, 12))
+                .birthday(LocalDate.of(2000, 4, 12))
                 .phone("79053791777").build();
     }
 
@@ -57,7 +56,7 @@ public class ClientsService {
                 .name("Елена")
                 .middleName("Сидорова")
                 .surname("Александровна")
-                .birthday(LocalDate.of(1990, 3, 17))
+                .birthday(LocalDate.of(1990, 4, 17))
                 .phone("79126591227").build();
     }
 
@@ -77,7 +76,7 @@ public class ClientsService {
                 .name("Иван")
                 .middleName("Иванов")
                 .surname("Иванович")
-                .birthday(LocalDate.of(1990, 10, 1))
+                .birthday(LocalDate.of(1990, 4, 1))
                 .phone("79148891227").build();
     }
 }
